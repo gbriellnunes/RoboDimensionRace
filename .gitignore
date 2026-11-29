@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais e variáveis locais
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Ferramentas e arquivos temporários
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.log
+Thumbs.db
+Desktop.ini
